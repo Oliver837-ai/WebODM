@@ -1,0 +1,23 @@
+{
+  "servers": {
+    "webodm-local": {
+      "type": "stdio",
+      "command": "/home/cinnamon/.local/mcp-webodm-venv/bin/python",
+      "args": [
+        "/home/cinnamon/.copilot/session-state/3cb6c686-7a98-4414-94ab-2e47c233804e/files/webodm_mcp.py"
+      ],
+      "env": {
+        "WEBODM_API_URL": "http://127.0.0.1:8000",
+        "WEBODM_TOKEN": "${input:webodm-token}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "webodm-token",
+      "description": "WebODM JWT token",
+      "password": true
+    }
+  ]
+}
